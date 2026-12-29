@@ -4628,7 +4628,7 @@ mod tests {
         let saved = |b: &Bed| Config::load(&Home(b.dir.join("home"))).unwrap().providers.len();
         assert_eq!(saved(&b), 0);
         let s = enter(&mut b, "sesame");
-        assert!(s.contains("mine is ready: 1 model") && b.app.picker.is_some(), "{s}");
+        assert!(s.contains("mine is ready: 1 model.") && b.app.picker.is_some(), "{s}");
         assert_eq!(saved(&b), 1);
         // Nobody is there at all. That is an address to correct as well.
         b.key(KeyCode::Esc);
