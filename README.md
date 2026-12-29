@@ -55,6 +55,19 @@ On Linux, your tests run in a sandbox only if `bubblewrap` is installed, and Ubu
 
 If your tests pass, it says `TOUCHDOWN`. If they failed before the change too, it says so, and if they cannot tell, it makes no call. [More about the ref](docs/guide.md#the-ref).
 
+**How did the last commits do?** `touchdown ref --last 20` tests each of them. This is the record of a small sample project, where we broke one line on purpose:
+
+```text
+  T T T x = T
+  4 touchdowns, 1 no good (1 repaired), 1 failed before too. Longest streak: 3
+
+  x 036c986  NO GOOD            Simplify discounts
+      ✗ test_discount
+      all tests pass again in 291c3b8, 2 commits later
+```
+
+It names no authors, and it makes no call where today's packages cannot test an old commit. [More about the record](docs/guide.md#the-record-of-the-last-commits).
+
 **Let your agent do it by itself:** one line adds the ref to [Claude Code, Codex, Cursor, OpenCode or Gemini CLI](docs/ref-in-your-agent.md). It also runs on every pull request, as a [GitHub Action](https://github.com/marketplace/actions/touchdown-ref).
 
 ## What it can do
