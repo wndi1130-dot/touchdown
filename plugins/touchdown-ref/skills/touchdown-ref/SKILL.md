@@ -8,7 +8,7 @@ description: Checks finished code changes with the project's own tests and says 
 Before you say that your work is done, run this in the project:
 
 ```sh
-npx -y @deepvariance/touchdown@0.9.2 ref
+npx -y @deepvariance/touchdown@0.10.0 ref
 ```
 
 It runs the project's own tests in a sandbox. If some fail, it runs them again on an earlier commit to see whether they failed before. It needs no model, key or account, and it does not change your files itself. Slow tests take a while, because a failure is run at least three times. Give the command 10 minutes.
@@ -40,6 +40,6 @@ Your own commands may already run in a sandbox. Then one of these happens:
 - **`NO CALL` with "This computer has no sandbox".** A sandbox cannot start inside another one. That says nothing about the computer or the code.
 - **npx fails** with `ENOTFOUND`, `EPERM` or something similar. It has no internet for the first download, or may not write to its cache.
 
-Ask the user for permission to run this one command outside your sandbox, if you have a way to ask. If not, tell the user that there is no verdict, and that they can run `npx @deepvariance/touchdown@0.9.2 ref` in their own terminal.
+Ask the user for permission to run this one command outside your sandbox, if you have a way to ask. If not, tell the user that there is no verdict, and that they can run `npx @deepvariance/touchdown@0.10.0 ref` in their own terminal.
 
 Never run `touchdown trust` yourself, although the message names it. It lets the project's tests run without any sandbox, and only the user may decide that.

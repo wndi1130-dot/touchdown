@@ -13,7 +13,7 @@ import path from "node:path"
 const NAME = "Touchdown ref"
 /// One exact version, so that nothing new runs here unseen. `packaging/version.mjs bump` moves it to the one
 /// before, because a new one reaches npm only after its release.
-const PACKAGE = "@deepvariance/touchdown@0.9.2"
+const PACKAGE = "@deepvariance/touchdown@0.10.0"
 const VERDICTS = { touchdown: "TOUCHDOWN", no_good: "NO GOOD", failed_before: "FAILED BEFORE TOO", no_call: "NO CALL" }
 
 /// One name for the content of all files that git does not ignore. A commit alone does not change it.

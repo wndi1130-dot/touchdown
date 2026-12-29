@@ -4,6 +4,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com), and versions 
 
 ## Unreleased
 
+## 0.11.0 - 2026-12-29
+
 - `touchdown ref --last 20` tests each of the last 20 commits and shows the record: which ones broke a test, which commit repaired it, and the most commits in a row where all tests passed. It names no authors. See [The record of the last commits](docs/guide.md#the-record-of-the-last-commits)
 - In PHP projects, Touchdown uses the `test` script of `composer.json` when the packages are installed. Before, it started Pest or PHPUnit directly and missed the options in that script. Thanks to @jay23606
 - `composer test` counts as running tests and not as a download, and Composer no longer ends it after five minutes
